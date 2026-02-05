@@ -1,0 +1,5 @@
+{
+  "name": "FitCoach Pro",
+  "description": "A comprehensive fitness management app for coaches and students, featuring class scheduling, attendance tracking, payments, and performance analytics.",
+  "requestFramePermissions": []
+}
